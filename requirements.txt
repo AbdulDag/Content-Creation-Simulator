@@ -1,0 +1,14 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Vision Preprocessor – Python dependencies
+# ─────────────────────────────────────────────────────────────────────────────
+# Core
+opencv-python-headless>=4.9.0   # headless build – no GUI libs, server-safe
+numpy>=1.26.0                   # array ops
+
+# Optional – GPU acceleration (install only if a CUDA-capable GPU is present)
+# cupy-cuda12x>=13.0.0          # uncomment and pick the correct CUDA variant:
+#   cupy-cuda11x  (CUDA 11.x)
+#   cupy-cuda12x  (CUDA 12.x)
+
+# Development / testing (not needed in production)
+pytest>=8.0.0
